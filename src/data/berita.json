@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "judul": "Seminar Nasional Artificial Intelligence 2026",
+    "tipe": "dosen",
+    "kategori": "Seminar",
+    "tanggal": "2026-03-15",
+    "deskripsi": "Seminar nasional yang menghadirkan pakar AI dari berbagai universitas dan industri. Membahas perkembangan terkini di bidang kecerdasan buatan dan penerapannya.",
+    "penulis": "Dr. Ahmad Fauzi, M.Kom."
+  },
+  {
+    "id": 2,
+    "judul": "Lomba Hackathon Nasional — Tim IF UNIBALE Raih Juara 2",
+    "tipe": "mahasiswa",
+    "kategori": "Lomba",
+    "tanggal": "2026-02-20",
+    "deskripsi": "Tim mahasiswa Teknik Informatika berhasil meraih juara 2 dalam kompetisi Hackathon Nasional yang diselenggarakan di Jakarta dengan tema Smart City.",
+    "penulis": "HMIF UNIBALE"
+  },
+  {
+    "id": 3,
+    "judul": "Workshop IoT dan Embedded Systems",
+    "tipe": "mahasiswa",
+    "kategori": "Workshop",
+    "tanggal": "2026-02-10",
+    "deskripsi": "Workshop hands-on tentang Internet of Things menggunakan Arduino dan Raspberry Pi. Mahasiswa belajar membuat prototype smart home system.",
+    "penulis": "Lab IoT UNIBALE"
+  },
+  {
+    "id": 4,
+    "judul": "Penelitian Dosen IF Terbit di Jurnal Internasional",
+    "tipe": "dosen",
+    "kategori": "Penelitian",
+    "tanggal": "2026-01-28",
+    "deskripsi": "Penelitian kolaboratif dosen Teknik Informatika mengenai optimasi algoritma machine learning berhasil dipublikasikan di jurnal internasional terindeks Scopus.",
+    "penulis": "Dr. Rudi Hartono, M.T."
+  },
+  {
+    "id": 5,
+    "judul": "Kunjungan Industri ke Google Indonesia",
+    "tipe": "mahasiswa",
+    "kategori": "Kunjungan",
+    "tanggal": "2026-01-15",
+    "deskripsi": "Mahasiswa semester 5 dan 7 mengunjungi kantor Google Indonesia di Jakarta untuk mempelajari budaya kerja dan teknologi terkini di industri.",
+    "penulis": "Prodi TI UNIBALE"
+  },
+  {
+    "id": 6,
+    "judul": "MoU dengan PT Telkom Indonesia",
+    "tipe": "dosen",
+    "kategori": "Kerjasama",
+    "tanggal": "2026-01-05",
+    "deskripsi": "Penandatanganan MoU kerjasama antara Prodi Teknik Informatika dengan PT Telkom Indonesia untuk program magang dan penelitian bersama.",
+    "penulis": "Kaprodi TI"
+  },
+  {
+    "id": 7,
+    "judul": "Webinar Cloud Computing dan DevOps",
+    "tipe": "mahasiswa",
+    "kategori": "Webinar",
+    "tanggal": "2026-04-10",
+    "deskripsi": "Webinar tentang pengenalan Cloud Computing dan praktik DevOps modern bersama praktisi dari AWS dan Google Cloud.",
+    "penulis": "HMIF UNIBALE"
+  },
+  {
+    "id": 8,
+    "judul": "Pelatihan Sertifikasi Oracle Database",
+    "tipe": "dosen",
+    "kategori": "Pelatihan",
+    "tanggal": "2026-05-20",
+    "deskripsi": "Pelatihan intensif sertifikasi Oracle Database Administration untuk dosen-dosen prodi Teknik Informatika.",
+    "penulis": "Prodi TI UNIBALE"
+  }
+]

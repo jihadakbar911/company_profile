@@ -1,0 +1,81 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Berita {
+  id        Int      @id @default(autoincrement())
+  judul     String
+  tipe      String
+  kategori  String
+  tanggal   DateTime
+  deskripsi String
+  penulis   String   @default("Admin")
+  gambar    String?
+  createdAt DateTime @default(now())
+}
+
+model Dosen {
+  id             Int    @id @default(autoincrement())
+  nama           String
+  nip            String @unique
+  jabatan        String
+  email          String?
+  foto           String?
+  bidangKeahlian String
+  urutan         Int    @default(0)
+}
+
+model Galeri {
+  id         Int      @id @default(autoincrement())
+  judul      String
+  keterangan String?
+  gambar     String
+  kategori   String
+  tanggal    DateTime @default(now())
+}
+
+model Pengumuman {
+  id    Int     @id @default(autoincrement())
+  teks  String
+  link  String?
+  aktif Boolean @default(true)
+}
+
+model KalenderAkademik {
+  id       Int    @id @default(autoincrement())
+  tanggal  String
+  kegiatan String
+  semester String
+  urutan   Int    @default(0)
+}
+
+model AlumniTestimoni {
+  id         Int     @id @default(autoincrement())
+  nama       String
+  angkatan   String
+  perusahaan String
+  posisi     String
+  testimoni  String
+  foto       String?
+}
+
+model StrukturOrganisasi {
+  id      Int     @id @default(autoincrement())
+  jabatan String
+  nama    String
+  level   Int     @default(0)
+  foto    String?
+  urutan  Int     @default(0)
+}
+
+model FasilitasLab {
+  id        Int     @id @default(autoincrement())
+  nama      String
+  deskripsi String
+  foto      String?
+  urutan    Int     @default(0)
+}
